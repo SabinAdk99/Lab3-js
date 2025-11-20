@@ -1,0 +1,232 @@
+/* Global base styles */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #0b1120;
+    color: #e5e7eb;
+    /* Offset for fixed navbar */
+    padding-top: 72px;
+}
+
+/* Custom navbar styling */
+.custom-navbar {
+    background: linear-gradient(
+        90deg,
+        #0f172a 0%,
+        #1e293b 50%,
+        #0f172a 100%
+    );
+}
+
+.navbar .nav-link {
+    color: #e5e7eb;
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #38bdf8;
+}
+
+/* Hero section */
+.hero-section {
+    min-height: 80vh;
+    background: radial-gradient(circle at top, #1d283a 0%, #020617 60%);
+    color: #f9fafb;
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+
+.hero-image {
+    max-width: 90%;
+    box-shadow: 0 24px 50px rgba(15, 23, 42, 0.9);
+    border-radius: 1.5rem;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+.btn-outline-light {
+    color: #e5e7eb;
+    border-color: #e5e7eb;
+}
+
+.btn-outline-light:hover {
+    background-color: #e5e7eb;
+    color: #020617;
+}
+
+/* Section titles and subtitles */
+.section-title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #f9fafb;
+}
+
+.section-subtitle {
+    max-width: 40rem;
+    margin: 0 auto;
+    color: #9ca3af;
+}
+
+/* Light background sections */
+.bg-light-custom {
+    background-color: #020617;
+}
+
+/* Feature cards */
+.feature-card {
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    background: radial-gradient(circle at top left, #0f172a 0%, #020617 60%);
+    color: #e5e7eb;
+    border-radius: 1.25rem;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    box-shadow: 0 14px 40px rgba(15, 23, 42, 0.7);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 22px 50px rgba(15, 23, 42, 0.95);
+    border-color: #38bdf8;
+}
+
+.feature-icon-img {
+    max-width: 64px;
+}
+
+/* Team cards */
+.team-card {
+    border-radius: 1.25rem;
+    overflow: hidden;
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    background-color: #020617;
+    color: #e5e7eb;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.9);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.team-card img {
+    .team-card img {
+    width: 100%;
+    height: 260px;        /* FIXED HEIGHT for all images */
+    object-fit: cover;    /* crops properly */
+    object-position: center; /* centers the face */
+    border-bottom: 1px solid rgba(148, 163, 184, 0.4);
+}
+
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 1);
+}
+
+/* Carousel / testimonials */
+#testimonials {
+    background: radial-gradient(circle at top, #020617 0%, #020617 60%);
+}
+
+.carousel-caption {
+    position: static;
+    padding: 2rem 3rem;
+    margin: 0 auto;
+    max-width: 42rem;
+    background: rgba(15, 23, 42, 0.85);
+    border-radius: 1.5rem;
+    border: 1px solid rgba(148, 163, 184, 0.5);
+}
+
+.testimonial-text {
+    font-size: 1.1rem;
+    color: #e5e7eb;
+}
+
+.testimonial-name {
+    color: #38bdf8;
+    margin-top: 1rem;
+}
+
+/* Accordion */
+.accordion-item {
+    border-color: rgba(148, 163, 184, 0.4);
+    background-color: #020617;
+    color: #e5e7eb;
+}
+
+.accordion-button {
+    background-color: #020617;
+    color: #e5e7eb;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #0f172a;
+    color: #f9fafb;
+    box-shadow: inset 0 -1px 0 rgba(15, 23, 42, 0.9);
+}
+
+.accordion-button::after {
+    filter: invert(0.9);
+}
+
+/* Contact section */
+.contact-card {
+    background-color: #020617;
+    border-radius: 1.25rem;
+    border: 1px solid rgba(148, 163, 184, 0.4);
+}
+
+.contact-card .form-control,
+.contact-card .form-select,
+.contact-card textarea {
+    background-color: #020617;
+    border-color: rgba(148, 163, 184, 0.6);
+    color: #e5e7eb;
+}
+
+.contact-card .form-control::placeholder,
+.contact-card textarea::placeholder {
+    color: #6b7280;
+}
+
+.contact-card .form-control:focus,
+.contact-card .form-select:focus,
+.contact-card textarea:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 1px #38bdf8;
+}
+
+/* Footer */
+.footer-section {
+    background-color: #020617;
+    color: #9ca3af;
+    border-top: 1px solid rgba(148, 163, 184, 0.4);
+}
+
+/* Utility tweaks for smaller screens */
+@media (max-width: 767.98px) {
+    .hero-section {
+        padding-top: 5rem;
+        padding-bottom: 4rem;
+        text-align: center;
+    }
+
+    .carousel-caption {
+        padding: 1.5rem 1.25rem;
+    }
+
+    .section-title {
+        font-size: 1.9rem;
+    }
+}
