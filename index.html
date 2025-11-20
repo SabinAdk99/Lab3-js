@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic meta tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Academy – Bootstrap Lab</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <!-- Bootstrap Component: External framework stylesheet -->
+    <link 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" 
+        rel="stylesheet" 
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" 
+        crossorigin="anonymous"
+    >
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="home">
+
+    <!-- Bootstrap Component: Responsive navigation bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm fixed-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">Digital Academy</a>
+            <button 
+                class="navbar-toggler" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#mainNavbar" 
+                aria-controls="mainNavbar" 
+                aria-expanded="false" 
+                aria-label="Toggle navigation"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hero">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#team">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Bootstrap Component: Hero / main section with grid and buttons -->
+    <section id="hero" class="hero-section d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center gy-4">
+                <div class="col-lg-6">
+                    <h1 class="display-5 fw-bold mb-3">Learn Digital Skills for Tomorrow</h1>
+                    <p class="lead mb-4">
+                        Digital Academy helps you build real-world skills in coding, design, and tech.
+                        Track your progress, learn at your own pace, and grow your career.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#contact" class="btn btn-primary btn-lg">Sign Up Now</a>
+                        <a href="#features" class="btn btn-outline-light btn-lg">Explore Features</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img 
+                        src="assets/images/hero.jpg" 
+                        class="img-fluid rounded hero-image" 
+                        alt="Students learning online"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap Component: Features section using grid system and cards -->
+    <section id="features" class="py-5 bg-light-custom">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Why Choose Digital Academy?</h2>
+                <p class="section-subtitle">
+                    Everything you need to learn, practice, and grow in one place.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Feature 1 -->
+                <div class="col-md-4">
+                    <div class="card feature-card h-100 text-center">
+                        <div class="card-body">
+                            <div class="feature-icon mb-3">
+                                <!-- Symbol (Icon image) -->
+                                <img 
+                                    src="assets/images/feature1.png" 
+                                    alt="Courses icon" 
+                                    class="img-fluid feature-icon-img"
+                                >
+                            </div>
+                            <h5 class="card-title mb-3">Structured Learning Paths</h5>
+                            <p class="card-text">
+                                Follow guided paths in web development, mobile apps, and UI/UX design,
+                                with step-by-step projects and milestones.
+                            </p>
+                            <a href="#about" class="btn btn-outline-primary">View Programs</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="col-md-4">
+                    <div class="card feature-card h-100 text-center">
+                        <div class="card-body">
+                            <div class="feature-icon mb-3">
+                                <img 
+                                    src="assets/images/feature2.png" 
+                                    alt="Practice icon" 
+                                    class="img-fluid feature-icon-img"
+                                >
+                            </div>
+                            <h5 class="card-title mb-3">Hands-On Projects</h5>
+                            <p class="card-text">
+                                Build real applications, dashboards, and designs that you can showcase
+                                in your portfolio or use in job interviews.
+                            </p>
+                            <a href="#testimonials" class="btn btn-outline-primary">See Results</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="col-md-4">
+                    <div class="card feature-card h-100 text-center">
+                        <div class="card-body">
+                            <div class="feature-icon mb-3">
+                                <img 
+                                    src="assets/images/feature3.png" 
+                                    alt="Community icon" 
+                                    class="img-fluid feature-icon-img"
+                                >
+                            </div>
+                            <h5 class="card-title mb-3">Supportive Community</h5>
+                            <p class="card-text">
+                                Learn with peers, get feedback from mentors, and never feel stuck 
+                                when you face a challenging concept or bug.
+                            </p>
+                            <a href="#contact" class="btn btn-outline-primary">Join Community</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap Component: Alternating content rows using grid and responsive columns -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Learn by Doing</h2>
+                <p class="section-subtitle">
+                    Each module mixes theory, practice, and reflection to help the knowledge stick.
+                </p>
+            </div>
+
+            <!-- First row: text left, image right -->
+            <div class="row align-items-center gy-4 mb-5">
+                <div class="col-lg-6">
+                    <h3 class="mb-3">Interactive Lessons and Quizzes</h3>
+                    <p>
+                        Every lesson includes short videos, examples, and mini-challenges.
+                        Instant feedback helps you correct mistakes quickly and understand
+                        why your code works.
+                    </p>
+                    <p>
+                        You can learn in small chunks, pause when needed, and resume 
+                        exactly where you left off, even on your phone.
+                    </p>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img 
+                        src="assets/images/about1.jpg" 
+                        class="img-fluid rounded shadow-sm" 
+                        alt="Interactive learning illustration"
+                    >
+                </div>
+            </div>
+
+            <!-- Second row: image left, text right -->
+            <div class="row align-items-center gy-4">
+                <div class="col-lg-6 text-center order-lg-1 order-2">
+                    <img 
+                        src="assets/images/about2.jpg" 
+                        class="img-fluid rounded shadow-sm" 
+                        alt="Student working on laptop"
+                    >
+                </div>
+                <div class="col-lg-6 order-lg-2 order-1">
+                    <h3 class="mb-3">Real-World Projects and Portfolios</h3>
+                    <p>
+                        Instead of only reading about concepts, you apply them in full projects:
+                        responsive websites, dashboards, mobile app layouts, and more.
+                    </p>
+                    <p>
+                        These projects can be added to your portfolio so that employers or clients 
+                        can see what you can actually build, not just what you have studied.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap Component: Team section using cards and grid layout -->
+    <section id="team" class="py-5 bg-light-custom">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Meet the Instructors</h2>
+                <p class="section-subtitle">
+                    A small team of instructors helping you move from beginner to confident creator.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Person 1 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card team-card h-100 text-center">
+                        <img 
+                            src="assets/images/person1.jpg" 
+                            class="card-img-top" 
+                            alt="Instructor 1"
+                        >
+                        <div class="card-body">
+                            <h5 class="card-title">Elon musk</h5>
+                            <p class="card-text">
+                                Front-end developer focused on modern JavaScript, UI frameworks, 
+                                and clean responsive design.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Person 2 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card team-card h-100 text-center">
+                        <img 
+                            src="assets/images/person2.jpg" 
+                            class="card-img-top" 
+                            alt="Instructor 2"
+                        >
+                        <div class="card-body">
+                            <h5 class="card-title">Steve Jobs</h5>
+                            <p class="card-text">
+                                Mobile app specialist helping students bring their Android app ideas 
+                                from concept to launch.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Person 3 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card team-card h-100 text-center">
+                        <img 
+                            src="assets/images/person3.jpg" 
+                            class="card-img-top" 
+                            alt="Instructor 3"
+                        >
+                        <div class="card-body">
+                            <h5 class="card-title">Bill Gates</h5>
+                            <p class="card-text">
+                                Data and backend mentor who loves clean architecture and 
+                                teaching debugging strategies.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Person 4 -->
+                <div class="col-md-3 col-sm-6">
+                    <div class="card team-card h-100 text-center">
+                        <img 
+                            src="assets/images/person4.jpg" 
+                            class="card-img-top" 
+                            alt="Instructor 4"
+                        >
+                        <div class="card-body">
+                            <h5 class="card-title">Sam Altman</h5>
+                            <p class="card-text">
+                                Designer focused on UX thinking, accessibility, and simple layouts 
+                                that feel good to use.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap Component: Carousel with indicators and controls -->
+    <section id="testimonials" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">What Learners Say</h2>
+                <p class="section-subtitle">
+                    A quick look at feedback from students who completed the programs.
+                </p>
+            </div>
+
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <!-- Carousel indicators -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+
+                <!-- Carousel items -->
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="carousel-caption d-block">
+                            <p class="testimonial-text">
+                                “I built my first responsive website from scratch and used it in my job applications.”
+                            </p>
+                            <h5 class="testimonial-name">Samira, Web Development Track</h5>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="carousel-caption d-block">
+                            <p class="testimonial-text">
+                                “The Android projects helped me understand how screens, navigation, and data work together.”
+                            </p>
+                            <h5 class="testimonial-name">Diego, Mobile Apps Track</h5>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="carousel-caption d-block">
+                            <p class="testimonial-text">
+                                “I finally feel confident reading documentation and debugging my own code.”
+                            </p>
+                            <h5 class="testimonial-name">Aisha, Full Stack Bootcamp</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carousel controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap Component: Accordion with at least 4 items -->
+    <section id="faq" class="py-5 bg-light-custom">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">
+                    Answers to a few common questions before you get started.
+                </p>
+            </div>
+
+            <div class="accordion" id="faqAccordion">
+                <!-- Accordion item 1 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button 
+                            class="accordion-button" 
+                            type="button" 
+                            data-bs-toggle="collapse" 
+                            data-bs-target="#collapseOne" 
+                            aria-expanded="true" 
+                            aria-controls="collapseOne"
+                        >
+                            Do I need previous coding experience?
+                        </button>
+                    </h2>
+                    <div 
+                        id="collapseOne" 
+                        class="accordion-collapse collapse show" 
+                        aria-labelledby="headingOne" 
+                        data-bs-parent="#faqAccordion"
+                    >
+                        <div class="accordion-body">
+                            No. We start with beginner-friendly modules and slowly move into 
+                            intermediate concepts. You can choose a path that matches your level.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accordion item 2 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button 
+                            class="accordion-button collapsed" 
+                            type="button" 
+                            data-bs-toggle="collapse" 
+                            data-bs-target="#collapseTwo" 
+                            aria-expanded="false" 
+                            aria-controls="collapseTwo"
+                        >
+                            How much time should I study each week?
+                        </button>
+                    </h2>
+                    <div 
+                        id="collapseTwo" 
+                        class="accordion-collapse collapse" 
+                        aria-labelledby="headingTwo" 
+                        data-bs-parent="#faqAccordion"
+                    >
+                        <div class="accordion-body">
+                            Many students study between six and eight hours per week, 
+                            but you can always adjust this based on your schedule.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accordion item 3 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                        <button 
+                            class="accordion-button collapsed" 
+                            type="button" 
+                            data-bs-toggle="collapse" 
+                            data-bs-target="#collapseThree" 
+                            aria-expanded="false" 
+                            aria-controls="collapseThree"
+                        >
+                            Do you provide certificates of completion?
+                        </button>
+                    </h2>
+                    <div 
+                        id="collapseThree" 
+                        class="accordion-collapse collapse" 
+                        aria-labelledby="headingThree" 
+                        data-bs-parent="#faqAccordion"
+                    >
+                        <div class="accordion-body">
+                            Yes. Each finished path includes a digital certificate and 
+                            a summary of the skills you practiced.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accordion item 4 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFour">
+                        <button 
+                            class="accordion-button collapsed" 
+                            type="button" 
+                            data-bs-toggle="collapse" 
+                            data-bs-target="#collapseFour" 
+                            aria-expanded="false" 
+                            aria-controls="collapseFour"
+                        >
+                            Can I cancel or pause my membership?
+                        </button>
+                    </h2>
+                    <div 
+                        id="collapseFour" 
+                        class="accordion-collapse collapse" 
+                        aria-labelledby="headingFour" 
+                        data-bs-parent="#faqAccordion"
+                    >
+                        <div class="accordion-body">
+                            You can cancel at any time. When you return, your progress 
+                            and completed projects will still be available.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap Component: Contact section using grid and form controls -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">
+                    Have a question or want to start a learning plan? Send us a quick message.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Div 1: Contact form -->
+                <div class="col-lg-7">
+                    <div class="card shadow-sm contact-card h-100">
+                        <div class="card-body">
+                            <h4 class="mb-3">Contact Form</h4>
+                            <form>
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Full Name</label>
+                                    <input 
+                                        type="text" 
+                                        class="form-control" 
+                                        id="name" 
+                                        placeholder="Enter your full name"
+                                    >
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input 
+                                        type="email" 
+                                        class="form-control" 
+                                        id="email" 
+                                        placeholder="name@example.com"
+                                    >
+                                </div>
+                                <div class="mb-3">
+                                    <label for="topic" class="form-label">Topic</label>
+                                    <select class="form-select" id="topic">
+                                        <option selected>Choose a topic</option>
+                                        <option value="1">Getting started</option>
+                                        <option value="2">Programs and pricing</option>
+                                        <option value="3">Technical support</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea 
+                                        class="form-control" 
+                                        id="message" 
+                                        rows="4" 
+                                        placeholder="Write your question or message here"
+                                    ></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">
+                                    Send Message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Div 2: List / paragraph with contact info -->
+                <div class="col-lg-5">
+                    <div class="card shadow-sm contact-card h-100">
+                        <div class="card-body">
+                            <h4 class="mb-3">Contact Details</h4>
+                            <p>
+                                We usually respond within one business day. If your question is 
+                                about assignments or course structure, please include your program 
+                                name and level.
+                            </p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2">
+                                    <strong>Email:</strong> support@digitalacademy.example
+                                </li>
+                                <li class="mb-2">
+                                    <strong>Phone:</strong> +1 (555) 123-4567
+                                </li>
+                                <li class="mb-2">
+                                    <strong>Office Hours:</strong> Monday to Friday, 9:00 – 17:00
+                                </li>
+                            </ul>
+                            <p class="mb-0">
+                                You can also follow us on social platforms to see project highlights,
+                                student stories, and new course releases throughout the year.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap Component: Simple footer layout -->
+    <footer class="py-4 footer-section">
+        <div class="container text-center">
+            <p class="mb-1">&copy; <span id="year"></span> Digital Academy. All rights reserved.</p>
+            <p class="small mb-0">
+                Built as a Bootstrap lab project demonstrating responsive components on a single page.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle (includes Popper) -->
+    <!-- Bootstrap Component: JavaScript bundle to enable interactive components -->
+    <script 
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" 
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" 
+        crossorigin="anonymous">
+    </script>
+
+    <!-- Small script to update footer year -->
+    <script>
+        const yearSpan = document.getElementById("year");
+        if (yearSpan) {
+            yearSpan.textContent = new Date().getFullYear().toString();
+        }
+    </script>
+</body>
+</html>
